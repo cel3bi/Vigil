@@ -1,0 +1,31 @@
+<v:SettingsPage x:Class="Vigil.Views.DiscordLockPart"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:v="clr-namespace:Vigil.Views">
+    <StackPanel>
+        <TextBlock Style="{StaticResource Section}" Margin="0,24,0,0" Text="Lock from Discord" />
+        <TextBlock Style="{StaticResource Help}" FontSize="13" TextWrapping="Wrap" Margin="0,0,0,14" Text="Type /lock in your Discord server and this PC locks. /status says whether it's locked. Only admins of servers you own can use them, and nothing in Discord can unlock it." />
+        <StackPanel x:Name="SetUp">
+            <TextBlock Style="{StaticResource Body}" TextWrapping="Wrap" Text="1. In Discord's Developer Portal, click New Application and call it Vigil." />
+            <Button x:Name="OpenPortal" Style="{StaticResource QuietButton}" Content="Open the Developer Portal" HorizontalAlignment="Left" Margin="0,8,0,14" />
+            <TextBlock Style="{StaticResource Body}" TextWrapping="Wrap" Text="2. Click Bot, then Reset Token, then Copy." />
+            <TextBlock Style="{StaticResource Body}" TextWrapping="Wrap" Margin="0,14,0,8" Text="3. Paste it here." />
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <PasswordBox x:Name="Token" AutomationProperties.Name="Bot token" />
+                <Button x:Name="Connect" Grid.Column="1" Style="{StaticResource QuietButton}" Content="Connect" Margin="8,0,0,0" MinWidth="104" />
+            </Grid>
+        </StackPanel>
+        <StackPanel x:Name="Done">
+            <TextBlock Style="{StaticResource Body}" TextWrapping="Wrap" Text="Add the bot to your server, then type /lock or /status there." />
+            <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                <Button x:Name="Invite" Style="{StaticResource QuietButton}" Content="Add it to my server" />
+                <Button x:Name="RemoveBot" Style="{StaticResource QuietButton}" Content="Turn off" Margin="8,0,0,0" />
+            </StackPanel>
+        </StackPanel>
+        <v:Note x:Name="BotNote" Margin="0,8,0,0" />
+    </StackPanel>
+</v:SettingsPage>

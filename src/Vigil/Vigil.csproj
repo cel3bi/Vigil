@@ -12,7 +12,7 @@
     <StartupObject>Vigil.Program</StartupObject>
     <ApplicationIcon>Assets\Vigil.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Product>Vigil</Product>
     <Copyright>Copyright (C) 2026 Vigil contributors. GPL-3.0-or-later.</Copyright>
     <Description>Walk-away lock: hides every screen, keeps the PC awake, unlocks with your PIN.</Description>

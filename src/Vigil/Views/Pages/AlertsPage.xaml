@@ -20,5 +20,6 @@
             </StackPanel>
         </v:SettingRow>
         <v:AlertsPart x:Name="Details" />
+        <v:DiscordLockPart x:Name="FromDiscord" />
     </StackPanel>
 </v:SettingsPage>

@@ -96,6 +96,7 @@ internal static class SettingsRules
         c.Hotkey = Core.Hotkey.Parse(c.Hotkey)?.ToString() ?? "Ctrl+Alt+L";
         if (c.Credential != CredentialKind.Pin) c.AutoUnlock = false;
         if (string.IsNullOrWhiteSpace(c.CopyDir)) c.CopyDir = null;
+        if (c.BotProtected is null) c.BotApp = null;
         c.CountClipZero = double.IsFinite(c.CountClipZero) ? Math.Clamp(c.CountClipZero, 1, 25) : 10;
         c.AlarmClip = AlarmFiles.Name(c.AlarmClip);
         c.VoiceClip = AlarmFiles.Name(c.VoiceClip);

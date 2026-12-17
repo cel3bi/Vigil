@@ -35,7 +35,7 @@ What makes it different from the normal Windows lock?
 - Free and open source
 - Nothing stops: everything you left running keeps going
 - Simple: pick a PIN and you're done
-- Private: no account, no ads, no tracking. It never goes online unless you turn on alerts
+- Private: no account, no ads, no tracking. It never goes online unless you turn on alerts or Discord
 - Alarm: choose from 8 sounds or use your own, as loud as your speakers go
 - Alerts: get a message on Discord (or [ntfy](https://ntfy.sh)) when someone touches your PC
 - Camera: takes a photo and video of whoever set off the alarm
@@ -44,6 +44,7 @@ What makes it different from the normal Windows lock?
 - A second PIN, in case someone makes you unlock it. It works like normal, but secretly sends you an alert
 - USB alarm: know when someone plugs something in
 - Can lock by itself when you walk away
+- Lock it from Discord: type `/lock` in your server. `/status` tells you if it's locked. Nothing in Discord can unlock it
 - Make it yours: themes, colors, your own picture, a note like "Back at 3"
 - Hard to get around: `Alt+Tab`, the Windows key and Task Manager are blocked. If someone kills Vigil, the real Windows lock takes over
 
@@ -65,6 +66,18 @@ Vigil walks you through it in the setup. The short version:
 3. Click **Copy Webhook URL** and paste it into Vigil
 
 Keep that link to yourself. Anyone who has it can post in your channel.
+
+## Lock it from Discord
+
+Forgot to lock before you left? Type `/lock` in your Discord server and your PC locks. Type `/status` to see if it's locked.
+
+1. Open **Vigil Settings > Alerts > Lock from Discord**
+2. Click **Open the Developer Portal**, then **New Application**, and call it Vigil
+3. Click **Bot**, then **Reset Token**, then **Copy**
+4. Paste it into Vigil and click **Connect**
+5. Add the bot to your server
+
+Only admins can use it, and only in servers you own. Nothing in Discord can unlock your PC. Keep the token to yourself.
 
 ## A word of warning
 
@@ -93,7 +106,7 @@ Vigil stops people at your desk: roommates, siblings, coworkers. It does not sto
 - A: Yes, with [RustDesk](https://rustdesk.com). Turn on **RustDesk while locked** in the settings.
 
 - Q: Does it slow my PC down?
-- A: No. It isn't even running until you lock (unless you want it to lock by itself).
+- A: No. It isn't even running until you lock (unless you want it to lock by itself or from Discord).
 
 - Q: Is it safe? Does it steal my PIN?
 - A: Nope. Your PIN is scrambled, encrypted, and never leaves your PC. See the code for yourself!

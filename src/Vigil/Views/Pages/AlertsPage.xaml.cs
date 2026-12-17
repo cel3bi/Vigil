@@ -12,7 +12,7 @@ public partial class AlertsPage : SettingsPage
     public AlertsPage()
     {
         InitializeComponent();
-        Use(Details);
+        Use(Details, FromDiscord);
         ShowHow.Click += (_, _) => Open("Get notified");
         Link.TextChanged += (_, _) => { if (!Filling) { Judge(left: false); typed.Stop(); typed.Start(); } };
         Link.LostKeyboardFocus += (_, _) => { if (Link.IsReadOnly) return; Judge(left: true); SaveLink(); ShowLink(); };

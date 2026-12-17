@@ -170,6 +170,10 @@ internal sealed class VigilConfig
 
     [JsonPropertyName("alert")] public string? AlertProtected { get; set; }
 
+    [JsonPropertyName("bot")] public string? BotProtected { get; set; }
+
+    [JsonPropertyName("botApp")] public string? BotApp { get; set; }
+
     [JsonPropertyName("idleSeconds")] public int IdleSeconds { get; set; } = 10;
 
     [JsonPropertyName("camera")] public string CameraDevice { get; set; } = "";
@@ -184,7 +188,7 @@ internal static class ConfigStore
     private static readonly JsonSerializerOptions Json = new() { WriteIndented = true, Converters = { new LenientEnumConverter() } };
     internal const int MinPinLength = 6, MaxPinLength = 32, MinPasswordLength = 8, MaxPasswordLength = 64;
     private const int Iterations = 600_000;
-    private static readonly byte[] DpapiEntropy = Encoding.UTF8.GetBytes("Vigil.alert.v1");
+    private static readonly byte[] DpapiEntropy = Encoding.UTF8.GetBytes("Vigil.alert.v1"), BotEntropy = Encoding.UTF8.GetBytes("Vigil.bot.v1");
 
     internal static VigilConfig Load()
     {
@@ -332,6 +336,20 @@ internal static class ConfigStore
         {
             return null;
         }
+    }
+
+    internal static string? ReadBotToken(VigilConfig config)
+    {
+        if (string.IsNullOrEmpty(config.BotProtected)) return null;
+        try { return Encoding.UTF8.GetString(ProtectedData.Unprotect(Convert.FromBase64String(config.BotProtected), BotEntropy, DataProtectionScope.CurrentUser)); }
+        catch { return null; }
+    }
+
+    internal static void WriteBotToken(VigilConfig config, string? token, string? app)
+    {
+        config.BotProtected = string.IsNullOrWhiteSpace(token) ? null
+            : Convert.ToBase64String(ProtectedData.Protect(Encoding.UTF8.GetBytes(token.Trim()), BotEntropy, DataProtectionScope.CurrentUser));
+        config.BotApp = config.BotProtected is null ? null : app;
     }
 
     internal static void WriteAlertUrl(VigilConfig config, string? url)
