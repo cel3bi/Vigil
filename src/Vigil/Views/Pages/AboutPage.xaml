@@ -9,7 +9,7 @@
         <v:SettingRow Title="Version">
             <TextBlock x:Name="Version" FontFamily="{StaticResource Code}" FontSize="13" Foreground="{DynamicResource Ink}" />
         </v:SettingRow>
-        <v:SettingRow Title="Source code" Description="github.com/celubos/Vigil">
+        <v:SettingRow Title="Source code" Description="github.com/cel3bi/Vigil">
             <Button x:Name="Code" Style="{StaticResource QuietButton}" Content="Open" AutomationProperties.Name="Open the source code" />
         </v:SettingRow>
         <v:SettingRow Title="License" Description="Free software. Use it, change it and share it, as long as your version stays open too. It comes with no warranty." Last="True">

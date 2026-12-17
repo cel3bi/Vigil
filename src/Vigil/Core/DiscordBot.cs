@@ -59,7 +59,7 @@ internal static class DiscordBot
     {
         var request = new HttpRequestMessage(method, Api + path);
         if (token is not null) request.Headers.Authorization = new AuthenticationHeaderValue("Bot", token);
-        request.Headers.UserAgent.ParseAdd("DiscordBot (https://github.com/celubos/Vigil, 1.0)");
+        request.Headers.UserAgent.ParseAdd("DiscordBot (https://github.com/cel3bi/Vigil, 1.0)");
         if (body is not null) request.Content = new StringContent(body.ToJsonString(), Encoding.UTF8, "application/json");
         return Http.SendAsync(request, stop);
     }

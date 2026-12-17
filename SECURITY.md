@@ -1,6 +1,6 @@
 # Security
 
-Found a way past the lock? Please don't post it publicly. [Tell me here](https://github.com/celubos/Vigil/security/advisories/new) instead.
+Found a way past the lock? Please don't post it publicly. [Tell me here](https://github.com/cel3bi/Vigil/security/advisories/new) instead.
 
 I'd love to hear about:
 

@@ -11,7 +11,7 @@ public partial class AboutPage : SettingsPage
         Code.Click += (_, _) =>
         {
             if (TestMode.On) { Log.Write("TEST: not opened."); return; }
-            try { Process.Start(new ProcessStartInfo("https://github.com/celubos/Vigil") { UseShellExecute = true })?.Dispose(); }
+            try { Process.Start(new ProcessStartInfo("https://github.com/cel3bi/Vigil") { UseShellExecute = true })?.Dispose(); }
             catch (Exception ex) { Log.Write("Couldn't open the source code: " + ex.GetType().Name); }
         };
     }

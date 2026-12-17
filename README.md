@@ -4,7 +4,7 @@ Lock your PC without stopping what it's doing. A simple, free app for Windows!
 
 ![Vigil](docs/images/demo.gif)
 
-[![Download](https://img.shields.io/github/v/release/celubos/Vigil?label=download&color=2f8f76)](https://github.com/celubos/Vigil/releases/latest/download/Vigil.exe) [![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+[![Download](https://img.shields.io/github/v/release/cel3bi/Vigil?label=download&color=2f8f76)](https://github.com/cel3bi/Vigil/releases/latest/download/Vigil.exe) [![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
 ## How does it work?
 
@@ -16,7 +16,7 @@ And if someone else tries to guess it? Your screens flash red, the alarm goes of
 
 ## Download
 
-- [Windows](https://github.com/celubos/Vigil/releases/latest/download/Vigil.exe)
+- [Windows](https://github.com/cel3bi/Vigil/releases/latest/download/Vigil.exe)
 
 Then:
 
@@ -119,8 +119,8 @@ Vigil stops people at your desk: roommates, siblings, coworkers. It does not sto
 
 ## Troubleshooting
 
-- My antivirus doesn't like it: Vigil blocks the keyboard and covers your screens, which looks scary to an antivirus. [Let me know](https://github.com/celubos/Vigil/issues) which one it is
-- Something else is broken: [open an issue](https://github.com/celubos/Vigil/issues) and add the log from **Settings > General > Log**
+- My antivirus doesn't like it: Vigil blocks the keyboard and covers your screens, which looks scary to an antivirus. [Let me know](https://github.com/cel3bi/Vigil/issues) which one it is
+- Something else is broken: [open an issue](https://github.com/cel3bi/Vigil/issues) and add the log from **Settings > General > Log**
 
 ## Uninstall
 
@@ -131,7 +131,7 @@ Vigil stops people at your desk: roommates, siblings, coworkers. It does not sto
 Install the [.NET 10 SDK](https://dotnet.microsoft.com/download), then:
 
 ```bash
-git clone https://github.com/celubos/Vigil
+git clone https://github.com/cel3bi/Vigil
 cd Vigil
 dotnet publish src/Vigil -c Release -o out
 ```
@@ -150,4 +150,4 @@ Found a way past the lock? Please [tell me privately](./SECURITY.md) first.
 
 ---
 
-Made with ❤️ by [celubos](https://github.com/celubos)
+Made with ❤️ by [cel3bi](https://github.com/cel3bi)
